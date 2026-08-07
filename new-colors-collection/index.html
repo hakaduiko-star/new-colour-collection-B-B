@@ -1,0 +1,479 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D0D0D" />
+  <title>NEW COLORS COLLECTION | Central India's Premium Beauty Destination — Jabalpur</title>
+  <meta name="description" content="Jabalpur's leading luxury multi-brand cosmetics marketplace. Premium makeup, Korean skincare, haircare, salon essentials & professional beauty tools. Wholesale & retail." />
+  <meta name="keywords" content="cosmetics store Jabalpur, luxury beauty India, Korean skincare Jabalpur, wholesale cosmetics Madhya Pradesh, salon supplies, Lakme, Maybelline, L'Oreal, Sugar, MAC, Huda Beauty, CeraVe, COSRX" />
+  <meta name="author" content="NEW COLORS COLLECTION" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="NEW COLORS COLLECTION — Central India's Premium Beauty Destination" />
+  <meta property="og:description" content="Luxury multi-brand cosmetics marketplace in Jabalpur. Premium makeup, Korean skincare, salon supplies — wholesale & retail." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230D0D0D'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-family='Georgia' font-size='58' fill='%23C9A227' font-weight='600'%3EN%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-mark">N</div>
+      <div class="loader-bar"><span></span></div>
+      <div class="loader-text">NEW COLORS COLLECTION</div>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursorFollower" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="NEW COLORS COLLECTION — Home">
+        <span class="nav-logo-mark">N</span>
+        <span class="nav-logo-text">NEW COLORS<br/><em>COLLECTION</em></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#categories">Shop</a>
+        <a href="#brands">Brands</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#korean">Korean Beauty</a>
+        <a href="#wholesale">Wholesale</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <a href="#wholesale" class="btn btn-gold nav-cta">Wholesale</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#categories">Shop</a>
+    <a href="#brands">Brands</a>
+    <a href="#bestsellers">Bestsellers</a>
+    <a href="#korean">Korean Beauty</a>
+    <a href="#wholesale">Wholesale</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="hero-gradient"></div>
+        <div class="hero-grain"></div>
+        <div class="hero-orbs">
+          <span class="orb orb-1"></span>
+          <span class="orb orb-2"></span>
+          <span class="orb orb-3"></span>
+        </div>
+        <div class="hero-floaters" aria-hidden="true">
+          <div class="floater f1"></div>
+          <div class="floater f2"></div>
+          <div class="floater f3"></div>
+          <div class="floater f4"></div>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow" data-reveal>
+          <span class="dot"></span> JABALPUR · MADHYA PRADESH · INDIA
+        </div>
+        <h1 class="hero-title">
+          <span class="line" data-reveal>Beauty Has A</span>
+          <span class="line italic" data-reveal>New Destination.</span>
+        </h1>
+        <p class="hero-sub" data-reveal>
+          Discover premium cosmetics, luxury skincare, Korean beauty, professional haircare and salon essentials — under one roof.
+        </p>
+        <div class="hero-cta" data-reveal>
+          <a href="#categories" class="btn btn-primary magnetic">Explore Collection</a>
+          <a href="#wholesale" class="btn btn-ghost magnetic">Wholesale Inquiry</a>
+          <a href="https://wa.me/919000000000" target="_blank" rel="noopener" class="btn btn-outline magnetic">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            WhatsApp
+          </a>
+          <a href="#contact" class="btn btn-outline magnetic">Visit Store</a>
+        </div>
+
+        <div class="hero-meta" data-reveal>
+          <div class="meta-item">
+            <div class="meta-num"><span data-count="5000">0</span>+</div>
+            <div class="meta-label">Genuine Products</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-num"><span data-count="100">0</span>+</div>
+            <div class="meta-label">Premium Brands</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-num"><span data-count="5">0</span>.0</div>
+            <div class="meta-label">Google Rating</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-num"><span data-count="1">0</span></div>
+            <div class="meta-label">Central India's Best</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#brands" class="hero-scroll" aria-label="Scroll to brands">
+        <span></span>
+        <em>Scroll</em>
+      </a>
+    </section>
+
+    <!-- BRAND MARQUEE -->
+    <section class="marquee" id="brands">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Lakme</span><span class="dot-sep">●</span>
+          <span>Maybelline</span><span class="dot-sep">●</span>
+          <span>L'Oréal Paris</span><span class="dot-sep">●</span>
+          <span>Mamaearth</span><span class="dot-sep">●</span>
+          <span>mCaffeine</span><span class="dot-sep">●</span>
+          <span>Blue Heaven</span><span class="dot-sep">●</span>
+          <span>Swiss Beauty</span><span class="dot-sep">●</span>
+          <span>Sugar</span><span class="dot-sep">●</span>
+          <span>MAC</span><span class="dot-sep">●</span>
+          <span>Huda Beauty</span><span class="dot-sep">●</span>
+          <span>Rare Beauty</span><span class="dot-sep">●</span>
+          <span>Dior</span><span class="dot-sep">●</span>
+          <span>Chanel</span><span class="dot-sep">●</span>
+          <span>Charlotte Tilbury</span><span class="dot-sep">●</span>
+          <span>Cetaphil</span><span class="dot-sep">●</span>
+          <span>CeraVe</span><span class="dot-sep">●</span>
+          <span>The Derma Co</span><span class="dot-sep">●</span>
+          <span>Minimalist</span><span class="dot-sep">●</span>
+          <span>Dot &amp; Key</span><span class="dot-sep">●</span>
+          <span>Beauty of Joseon</span><span class="dot-sep">●</span>
+          <span>COSRX</span><span class="dot-sep">●</span>
+          <span>Laneige</span><span class="dot-sep">●</span>
+          <span>Anua</span><span class="dot-sep">●</span>
+          <span>Skin1004</span><span class="dot-sep">●</span>
+          <span>Round Lab</span><span class="dot-sep">●</span>
+          <span>Medicube</span><span class="dot-sep">●</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Lakme</span><span class="dot-sep">●</span>
+          <span>Maybelline</span><span class="dot-sep">●</span>
+          <span>L'Oréal Paris</span><span class="dot-sep">●</span>
+          <span>Mamaearth</span><span class="dot-sep">●</span>
+          <span>mCaffeine</span><span class="dot-sep">●</span>
+          <span>Blue Heaven</span><span class="dot-sep">●</span>
+          <span>Swiss Beauty</span><span class="dot-sep">●</span>
+          <span>Sugar</span><span class="dot-sep">●</span>
+          <span>MAC</span><span class="dot-sep">●</span>
+          <span>Huda Beauty</span><span class="dot-sep">●</span>
+          <span>Rare Beauty</span><span class="dot-sep">●</span>
+          <span>Dior</span><span class="dot-sep">●</span>
+          <span>Chanel</span><span class="dot-sep">●</span>
+          <span>Charlotte Tilbury</span><span class="dot-sep">●</span>
+          <span>Cetaphil</span><span class="dot-sep">●</span>
+          <span>CeraVe</span><span class="dot-sep">●</span>
+          <span>The Derma Co</span><span class="dot-sep">●</span>
+          <span>Minimalist</span><span class="dot-sep">●</span>
+          <span>Dot &amp; Key</span><span class="dot-sep">●</span>
+          <span>Beauty of Joseon</span><span class="dot-sep">●</span>
+          <span>COSRX</span><span class="dot-sep">●</span>
+          <span>Laneige</span><span class="dot-sep">●</span>
+          <span>Anua</span><span class="dot-sep">●</span>
+          <span>Skin1004</span><span class="dot-sep">●</span>
+          <span>Round Lab</span><span class="dot-sep">●</span>
+          <span>Medicube</span><span class="dot-sep">●</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section section-categories" id="categories">
+      <div class="section-head">
+        <div class="section-eyebrow" data-reveal>— Curated Universe</div>
+        <h2 class="section-title" data-reveal>Shop By Category</h2>
+        <p class="section-sub" data-reveal>A complete world of beauty — from everyday essentials to international icons.</p>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-card cat-1" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Luxury Makeup</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-2" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Luxury Skincare</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-3" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Korean Beauty</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-4" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Haircare</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-5" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Salon Supplies</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-6" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Fragrances</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-7" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Men's Grooming</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-8" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Beauty Tools</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-9" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Imported</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-10" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Razors</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-11" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Beauty Machines</h3><span>Explore →</span></div></a>
+        <a class="cat-card cat-12" href="#" data-reveal><div class="cat-overlay"></div><div class="cat-content"><h3>Accessories</h3><span>Explore →</span></div></a>
+      </div>
+    </section>
+
+    <!-- BESTSELLERS -->
+    <section class="section section-products" id="bestsellers">
+      <div class="section-head">
+        <div class="section-eyebrow" data-reveal>— Loved By Thousands</div>
+        <h2 class="section-title" data-reveal>Bestsellers</h2>
+        <p class="section-sub" data-reveal>The pieces our customers reach for again and again.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product" data-reveal>
+          <div class="product-media p-media-1"><span class="tag">New</span></div>
+          <div class="product-info"><div class="product-brand">L'Oréal Paris</div><h4>Revitalift Hyaluronic Acid Serum</h4><div class="product-foot"><span class="price">₹849</span><button class="add">Add</button></div></div>
+        </article>
+        <article class="product" data-reveal>
+          <div class="product-media p-media-2"><span class="tag gold">Bestseller</span></div>
+          <div class="product-info"><div class="product-brand">CeraVe</div><h4>Hydrating Facial Cleanser</h4><div class="product-foot"><span class="price">₹599</span><button class="add">Add</button></div></div>
+        </article>
+        <article class="product" data-reveal>
+          <div class="product-media p-media-3"><span class="tag">Korean</span></div>
+          <div class="product-info"><div class="product-brand">COSRX</div><h4>Advanced Snail 96 Mucin Essence</h4><div class="product-foot"><span class="price">₹1,290</span><button class="add">Add</button></div></div>
+        </article>
+        <article class="product" data-reveal>
+          <div class="product-media p-media-4"><span class="tag gold">Trending</span></div>
+          <div class="product-info"><div class="product-brand">Maybelline</div><h4>Fit Me Matte + Poreless Foundation</h4><div class="product-foot"><span class="price">₹549</span><button class="add">Add</button></div></div>
+        </article>
+        <article class="product" data-reveal>
+          <div class="product-media p-media-5"><span class="tag">New</span></div>
+          <div class="product-info"><div class="product-brand">Beauty of Joseon</div><h4>Relief Sun: Rice + Probiotics SPF50</h4><div class="product-foot"><span class="price">₹1,150</span><button class="add">Add</button></div></div>
+        </article>
+        <article class="product" data-reveal>
+          <div class="product-media p-media-6"><span class="tag">Salon</span></div>
+          <div class="product-info"><div class="product-brand">L'Oréal Professionnel</div><h4>Serie Expert Absolut Repair Mask</h4><div class="product-foot"><span class="price">₹1,499</span><button class="add">Add</button></div></div>
+        </article>
+        <article class="product" data-reveal>
+          <div class="product-media p-media-7"><span class="tag gold">Iconic</span></div>
+          <div class="product-info"><div class="product-brand">Huda Beauty</div><h4>Easy Bake Loose Powder</h4><div class="product-foot"><span class="price">₹2,450</span><button class="add">Add</button></div></div>
+        </article>
+        <article class="product" data-reveal>
+          <div class="product-media p-media-8"><span class="tag">Clean</span></div>
+          <div class="product-info"><div class="product-brand">Minimalist</div><h4>10% Niacinamide Serum</h4><div class="product-foot"><span class="price">₹349</span><button class="add">Add</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- KOREAN FEATURE -->
+    <section class="section feature" id="korean">
+      <div class="feature-grid">
+        <div class="feature-media" data-reveal>
+          <div class="feature-img k-img"></div>
+          <div class="feature-stamp">
+            <div>K-Beauty<br/><em>Collection</em></div>
+          </div>
+        </div>
+        <div class="feature-text" data-reveal>
+          <div class="section-eyebrow">— The K-Beauty Edit</div>
+          <h2 class="section-title">Glass Skin.<br/>Powered by Science.</h2>
+          <p>Snail mucin, rice probiotics, heartleaf and centella — the same rituals trusted across Seoul, now at Jabalpur. Curated, authentic, and freshly stocked.</p>
+          <ul class="feature-list">
+            <li>Authentic Korean imports</li>
+            <li>Beauty of Joseon · COSRX · Anua · Laneige</li>
+            <li>Skin1004 · Round Lab · Medicube</li>
+            <li>Curated for Indian climates</li>
+          </ul>
+          <a href="#" class="btn btn-primary magnetic">Shop K-Beauty</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS BANNER -->
+    <section class="section banner">
+      <div class="banner-inner">
+        <div class="banner-text" data-reveal>
+          <div class="section-eyebrow gold">— Just Landed</div>
+          <h2 class="section-title light">New Arrivals<br/>This Week</h2>
+          <p>Fresh launches from international houses and cult Korean labels — only at NEW COLORS COLLECTION.</p>
+          <a href="#" class="btn btn-gold magnetic">Discover New</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section section-reviews" id="reviews">
+      <div class="section-head">
+        <div class="section-eyebrow" data-reveal>— 5.0 ★ Google Rated</div>
+        <h2 class="section-title" data-reveal>What Our Customers Say</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review" data-reveal>
+          <div class="stars">★★★★★</div>
+          <p>"Best cosmetics store in Jabalpur. Genuine products, premium packaging, and the Korean range is unmatched."</p>
+          <div class="review-author">— Priya S.</div>
+        </div>
+        <div class="review" data-reveal>
+          <div class="stars">★★★★★</div>
+          <p>"I order salon supplies for my studio from NEW COLORS — wholesale pricing is genuinely the best in MP."</p>
+          <div class="review-author">— Rahul M.</div>
+        </div>
+        <div class="review" data-reveal>
+          <div class="stars">★★★★★</div>
+          <p>"Luxury experience, helpful staff, and they stock brands I can't find anywhere else in Central India."</p>
+          <div class="review-author">— Ananya T.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="section section-insta">
+      <div class="section-head">
+        <div class="section-eyebrow" data-reveal>— @newcolorscollection</div>
+        <h2 class="section-title" data-reveal>Follow the Beauty</h2>
+        <p class="section-sub" data-reveal>Tag <strong>#NewColorsCollection</strong> for a chance to be featured.</p>
+      </div>
+      <div class="insta-grid">
+        <a class="insta-tile" data-reveal href="#"><div class="insta-img i-1"></div><div class="insta-overlay">↗</div></a>
+        <a class="insta-tile" data-reveal href="#"><div class="insta-img i-2"></div><div class="insta-overlay">↗</div></a>
+        <a class="insta-tile" data-reveal href="#"><div class="insta-img i-3"></div><div class="insta-overlay">↗</div></a>
+        <a class="insta-tile" data-reveal href="#"><div class="insta-img i-4"></div><div class="insta-overlay">↗</div></a>
+        <a class="insta-tile" data-reveal href="#"><div class="insta-img i-5"></div><div class="insta-overlay">↗</div></a>
+        <a class="insta-tile" data-reveal href="#"><div class="insta-img i-6"></div><div class="insta-overlay">↗</div></a>
+      </div>
+    </section>
+
+    <!-- WHOLESALE -->
+    <section class="section wholesale" id="wholesale">
+      <div class="wholesale-inner">
+        <div class="wholesale-text" data-reveal>
+          <div class="section-eyebrow gold">— B2B Program</div>
+          <h2 class="section-title">Wholesale &amp; Dealer Program</h2>
+          <p>Stock your salon, retail store, or studio with genuine, premium beauty — at trade prices. Trusted by 200+ businesses across Madhya Pradesh.</p>
+          <ul class="feature-list light">
+            <li>Exclusive trade pricing tiers</li>
+            <li>Pan-India dispatch for verified dealers</li>
+            <li>Priority restocks for fast-moving lines</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold magnetic">Apply for Wholesale</a>
+        </div>
+        <form class="wholesale-form glass" data-reveal onsubmit="event.preventDefault(); this.querySelector('.form-success').hidden=false; this.reset();">
+          <h3>Dealer Application</h3>
+          <label>Full Name<input type="text" required placeholder="Your name" /></label>
+          <label>Business Name<input type="text" required placeholder="Salon / Store name" /></label>
+          <label>Phone<input type="tel" required placeholder="+91" /></label>
+          <label>City<input type="text" required placeholder="Jabalpur" /></label>
+          <label>Monthly Requirement
+            <select required>
+              <option value="">Select range</option>
+              <option>₹10,000 – ₹50,000</option>
+              <option>₹50,000 – ₹2,00,000</option>
+              <option>₹2,00,000+</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary magnetic">Submit Application</button>
+          <p class="form-success" hidden>✓ Thank you. Our wholesale team will reach out within 24 hours.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- STORE GALLERY -->
+    <section class="section section-store">
+      <div class="section-head">
+        <div class="section-eyebrow" data-reveal>— Visit Us</div>
+        <h2 class="section-title" data-reveal>The Store</h2>
+        <p class="section-sub" data-reveal>A space designed like a luxury boutique — calm, curated, and inviting.</p>
+      </div>
+      <div class="store-grid">
+        <div class="store-tile s-1" data-reveal></div>
+        <div class="store-tile s-2" data-reveal></div>
+        <div class="store-tile s-3" data-reveal></div>
+        <div class="store-tile s-4" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-contact" id="contact">
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal>
+          <div class="section-eyebrow">— Get In Touch</div>
+          <h2 class="section-title">Visit Our Store</h2>
+          <p class="contact-line"><strong>Address</strong><br/>NEW COLORS COLLECTION, Jabalpur, Madhya Pradesh, India</p>
+          <p class="contact-line"><strong>Hours</strong><br/>Mon – Sat · 10:30 AM – 9:00 PM<br/>Sun · 11:00 AM – 8:00 PM</p>
+          <p class="contact-line"><strong>Phone</strong><br/><a href="tel:+919000000000">+91 90000 00000</a></p>
+          <p class="contact-line"><strong>Email</strong><br/><a href="mailto:hello@newcolorscollection.in">hello@newcolorscollection.in</a></p>
+          <div class="contact-cta">
+            <a class="btn btn-primary magnetic" href="https://wa.me/919000000000" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a class="btn btn-outline magnetic" href="tel:+919000000000">Call Now</a>
+          </div>
+        </div>
+        <div class="contact-map" data-reveal>
+          <iframe
+            title="NEW COLORS COLLECTION — Jabalpur"
+            src="https://www.google.com/maps?q=Jabalpur,Madhya%20Pradesh&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="nav-logo-mark">N</span>
+          <span class="nav-logo-text">NEW COLORS<br/><em>COLLECTION</em></span>
+        </div>
+        <p>Central India's premium beauty destination. Wholesale & retail.</p>
+        <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('.ns-ok').hidden=false;">
+          <input type="email" required placeholder="Email for drops & offers" />
+          <button class="btn btn-gold" type="submit">Subscribe</button>
+          <span class="ns-ok" hidden>✓ Subscribed</span>
+        </form>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h5>Shop</h5>
+          <a href="#">Makeup</a><a href="#">Skincare</a><a href="#">Korean Beauty</a><a href="#">Haircare</a><a href="#">Fragrances</a>
+        </div>
+        <div>
+          <h5>Brand</h5>
+          <a href="#">Our Story</a><a href="#">Store</a><a href="#">Wholesale</a><a href="#">Careers</a>
+        </div>
+        <div>
+          <h5>Help</h5>
+          <a href="#">Shipping</a><a href="#">Returns</a><a href="#">Authenticity</a><a href="#">Contact</a>
+        </div>
+        <div>
+          <h5>Follow</h5>
+          <a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a><a href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> NEW COLORS COLLECTION · Jabalpur, MP, India</span>
+      <span>Crafted with care · 5.0 ★ on Google</span>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/919000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+
